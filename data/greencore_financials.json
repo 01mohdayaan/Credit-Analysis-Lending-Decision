@@ -1,0 +1,239 @@
+{
+  "company": {
+    "name": "Greencore Group plc",
+    "ticker": "GNC.L",
+    "sector": "Consumer Staples — Convenience Foods",
+    "headquarters": "Dublin, Ireland",
+    "listing": "London Stock Exchange",
+    "description": "Greencore is one of the leading manufacturers of convenience foods in the UK, producing sandwiches, salads, sushi, ready meals, soups, sauces, and other food-to-go and food-for-later products.",
+    "employees": 11600,
+    "currency": "GBP_millions"
+  },
+  "financials": {
+    "FY2019": {
+      "fiscal_year_end": "2019-09-27",
+      "income_statement": {
+        "revenue": 1534.0,
+        "cost_of_goods_sold": 1025.0,
+        "gross_profit": 509.0,
+        "operating_expenses": 395.0,
+        "depreciation_amortization": 78.0,
+        "ebit": 114.0,
+        "ebitda": 192.0,
+        "interest_expense": 22.5,
+        "pretax_income": 91.5,
+        "tax_expense": 16.5,
+        "net_income": 75.0
+      },
+      "balance_sheet": {
+        "cash_and_equivalents": 45.0,
+        "accounts_receivable": 142.0,
+        "inventories": 62.0,
+        "other_current_assets": 18.0,
+        "total_current_assets": 267.0,
+        "property_plant_equipment": 410.0,
+        "goodwill_intangibles": 580.0,
+        "other_non_current_assets": 55.0,
+        "total_assets": 1312.0,
+        "accounts_payable": 195.0,
+        "short_term_debt": 35.0,
+        "current_portion_long_term_debt": 20.0,
+        "other_current_liabilities": 88.0,
+        "total_current_liabilities": 338.0,
+        "long_term_debt": 420.0,
+        "lease_liabilities": 120.0,
+        "other_non_current_liabilities": 78.0,
+        "total_liabilities": 956.0,
+        "total_equity": 356.0
+      },
+      "cash_flow": {
+        "operating_cash_flow": 155.0,
+        "capital_expenditure": -72.0,
+        "free_cash_flow": 83.0,
+        "debt_repayments": -30.0,
+        "dividends_paid": -22.0,
+        "total_debt_service": 52.0
+      }
+    },
+    "FY2020": {
+      "fiscal_year_end": "2020-09-25",
+      "income_statement": {
+        "revenue": 1264.0,
+        "cost_of_goods_sold": 878.0,
+        "gross_profit": 386.0,
+        "operating_expenses": 338.0,
+        "depreciation_amortization": 82.0,
+        "ebit": 48.0,
+        "ebitda": 130.0,
+        "interest_expense": 24.0,
+        "pretax_income": 24.0,
+        "tax_expense": 5.0,
+        "net_income": 19.0
+      },
+      "balance_sheet": {
+        "cash_and_equivalents": 78.0,
+        "accounts_receivable": 118.0,
+        "inventories": 55.0,
+        "other_current_assets": 15.0,
+        "total_current_assets": 266.0,
+        "property_plant_equipment": 395.0,
+        "goodwill_intangibles": 565.0,
+        "other_non_current_assets": 52.0,
+        "total_assets": 1278.0,
+        "accounts_payable": 172.0,
+        "short_term_debt": 30.0,
+        "current_portion_long_term_debt": 25.0,
+        "other_current_liabilities": 82.0,
+        "total_current_liabilities": 309.0,
+        "long_term_debt": 445.0,
+        "lease_liabilities": 115.0,
+        "other_non_current_liabilities": 80.0,
+        "total_liabilities": 949.0,
+        "total_equity": 329.0
+      },
+      "cash_flow": {
+        "operating_cash_flow": 112.0,
+        "capital_expenditure": -48.0,
+        "free_cash_flow": 64.0,
+        "debt_repayments": -25.0,
+        "dividends_paid": 0.0,
+        "total_debt_service": 25.0
+      }
+    },
+    "FY2021": {
+      "fiscal_year_end": "2021-09-24",
+      "income_statement": {
+        "revenue": 1378.0,
+        "cost_of_goods_sold": 938.0,
+        "gross_profit": 440.0,
+        "operating_expenses": 355.0,
+        "depreciation_amortization": 80.0,
+        "ebit": 85.0,
+        "ebitda": 165.0,
+        "interest_expense": 21.0,
+        "pretax_income": 64.0,
+        "tax_expense": 12.0,
+        "net_income": 52.0
+      },
+      "balance_sheet": {
+        "cash_and_equivalents": 62.0,
+        "accounts_receivable": 135.0,
+        "inventories": 58.0,
+        "other_current_assets": 16.0,
+        "total_current_assets": 271.0,
+        "property_plant_equipment": 388.0,
+        "goodwill_intangibles": 555.0,
+        "other_non_current_assets": 50.0,
+        "total_assets": 1264.0,
+        "accounts_payable": 182.0,
+        "short_term_debt": 25.0,
+        "current_portion_long_term_debt": 30.0,
+        "other_current_liabilities": 85.0,
+        "total_current_liabilities": 322.0,
+        "long_term_debt": 410.0,
+        "lease_liabilities": 110.0,
+        "other_non_current_liabilities": 75.0,
+        "total_liabilities": 917.0,
+        "total_equity": 347.0
+      },
+      "cash_flow": {
+        "operating_cash_flow": 138.0,
+        "capital_expenditure": -58.0,
+        "free_cash_flow": 80.0,
+        "debt_repayments": -35.0,
+        "dividends_paid": -10.0,
+        "total_debt_service": 45.0
+      }
+    },
+    "FY2022": {
+      "fiscal_year_end": "2022-09-30",
+      "income_statement": {
+        "revenue": 1670.0,
+        "cost_of_goods_sold": 1145.0,
+        "gross_profit": 525.0,
+        "operating_expenses": 378.0,
+        "depreciation_amortization": 82.0,
+        "ebit": 147.0,
+        "ebitda": 229.0,
+        "interest_expense": 19.5,
+        "pretax_income": 127.5,
+        "tax_expense": 24.0,
+        "net_income": 103.5
+      },
+      "balance_sheet": {
+        "cash_and_equivalents": 55.0,
+        "accounts_receivable": 158.0,
+        "inventories": 68.0,
+        "other_current_assets": 20.0,
+        "total_current_assets": 301.0,
+        "property_plant_equipment": 405.0,
+        "goodwill_intangibles": 548.0,
+        "other_non_current_assets": 48.0,
+        "total_assets": 1302.0,
+        "accounts_payable": 205.0,
+        "short_term_debt": 20.0,
+        "current_portion_long_term_debt": 35.0,
+        "other_current_liabilities": 92.0,
+        "total_current_liabilities": 352.0,
+        "long_term_debt": 375.0,
+        "lease_liabilities": 105.0,
+        "other_non_current_liabilities": 72.0,
+        "total_liabilities": 904.0,
+        "total_equity": 398.0
+      },
+      "cash_flow": {
+        "operating_cash_flow": 175.0,
+        "capital_expenditure": -68.0,
+        "free_cash_flow": 107.0,
+        "debt_repayments": -40.0,
+        "dividends_paid": -18.0,
+        "total_debt_service": 58.0
+      }
+    },
+    "FY2023": {
+      "fiscal_year_end": "2023-09-29",
+      "income_statement": {
+        "revenue": 1856.0,
+        "cost_of_goods_sold": 1268.0,
+        "gross_profit": 588.0,
+        "operating_expenses": 402.0,
+        "depreciation_amortization": 85.0,
+        "ebit": 186.0,
+        "ebitda": 271.0,
+        "interest_expense": 23.0,
+        "pretax_income": 163.0,
+        "tax_expense": 31.0,
+        "net_income": 132.0
+      },
+      "balance_sheet": {
+        "cash_and_equivalents": 68.0,
+        "accounts_receivable": 172.0,
+        "inventories": 75.0,
+        "other_current_assets": 22.0,
+        "total_current_assets": 337.0,
+        "property_plant_equipment": 425.0,
+        "goodwill_intangibles": 540.0,
+        "other_non_current_assets": 45.0,
+        "total_assets": 1347.0,
+        "accounts_payable": 218.0,
+        "short_term_debt": 15.0,
+        "current_portion_long_term_debt": 40.0,
+        "other_current_liabilities": 95.0,
+        "total_current_liabilities": 368.0,
+        "long_term_debt": 340.0,
+        "lease_liabilities": 100.0,
+        "other_non_current_liabilities": 68.0,
+        "total_liabilities": 876.0,
+        "total_equity": 471.0
+      },
+      "cash_flow": {
+        "operating_cash_flow": 198.0,
+        "capital_expenditure": -78.0,
+        "free_cash_flow": 120.0,
+        "debt_repayments": -45.0,
+        "dividends_paid": -25.0,
+        "total_debt_service": 70.0
+      }
+    }
+  }
+}
